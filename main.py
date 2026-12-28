@@ -122,20 +122,20 @@ def render_banner(map_code: str = "", status: str = "READY", clear: bool = False
         m_disp = m_disp[:21] + "…"
     st_col = "green" if status in ("ONLINE", "RUNNING") else "gold"
     print()
-    print(_btop(clr("ZX CRAFTLAND PRO", "white"), w))
+    print(_btop(clr("ARIYAN CRAFTLAND PRO", "white"), w))
     if w >= 46:
-        print(_bcenter(clr("███████╗██╗  ██╗    ██████╗ ██████╗  ██████╗ ", "green"), w))
-        print(_bcenter(clr("╚══███╔╝╚██╗██╔╝    ██╔══██╗██╔══██╗██╔═══██╗", "green"), w))
-        print(_bcenter(clr("  ███╔╝  ╚███╔╝     ██████╔╝██████╔╝██║   ██║", "cyan"), w))
-        print(_bcenter(clr(" ███╔╝   ██╔██╗     ██╔═══╝ ██╔══██╗██║   ██║", "cyan"), w))
-        print(_bcenter(clr("███████╗██╔╝ ██╗    ██║     ██║  ██║╚██████╔╝", "blue"), w))
-        print(_bcenter(clr("╚══════╝╚═╝  ╚═╝    ╚═╝     ╚═╝  ╚═╝ ╚═════╝ ", "gray"), w))
+        print(_bcenter(clr(" █████╗ ██████╗ ██╗██╗   ██╗ █████╗ ███╗   ██╗", "green"), w))
+        print(_bcenter(clr("██╔══██╗██╔══██╗██║╚██╗ ██╔╝██╔══██╗████╗  ██║", "green"), w))
+        print(_bcenter(clr("███████║██████╔╝██║ ╚████╔╝ ███████║██╔██╗ ██║", "cyan"), w))
+        print(_bcenter(clr("██╔══██║██╔══██╗██║  ╚██╔╝  ██╔══██║██║╚██╗██║", "cyan"), w))
+        print(_bcenter(clr("██║  ██║██║  ██║██║   ██║   ██║  ██║██║ ╚████║", "blue"), w))
+        print(_bcenter(clr("╚═╝  ╚═╝╚═╝  ╚═╝╚═╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝", "gray"), w))
         print(_bmid(w))
         print(_brow(f"  {clr('◆ ENGINE :', 'gray')} {clr('5 x 3 PARALLEL', 'cyan')}   {clr('◆ MODE :', 'gray')} {clr('MATCH + LIKE', 'gold')}", w))
         print(_brow(f"  {clr('◆ TARGET :', 'gray')} {clr(m_disp, 'white')}", w))
         print(_brow(f"  {clr('◆ STATUS :', 'gray')} {clr('● ' + status, st_col)}  {clr('◆ GUARD :', 'gray')} {clr('ANTI-TIMEOUT', 'green')}", w))
     else:
-        print(_bcenter(clr("ZX CRAFTLAND PRO", "green"), w))
+        print(_bcenter(clr("ARIYAN CRAFTLAND PRO", "green"), w))
         print(_bmid(w))
         print(_brow(f"  {clr('TARGET:', 'gray')} {clr(m_disp, 'gold')}", w))
         print(_brow(f"  {clr('STATUS:', 'gray')} {clr('● ' + status, st_col)}", w))

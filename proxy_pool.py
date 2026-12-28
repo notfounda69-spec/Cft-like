@@ -220,7 +220,7 @@ class FastProxyPool:
                 session,
                 "GET",
                 url,
-                headers={"User-Agent": "ZX-CRAFTLAND/2.1"},
+                headers={"User-Agent": "ARIYAN-CRAFTLAND/2.1"},
                 timeout_sec=2.0,
                 connect_sec=1.2,
             )

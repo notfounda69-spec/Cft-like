@@ -194,7 +194,7 @@ class CraftlandBotWorker:
         self.sess_key = bytes.fromhex(acc["aes_ak"]) if acc.get("aes_ak") else self.http_key
         self.sess_iv = bytes.fromhex(acc["iv_i"]) if acc.get("iv_i") else self.http_iv
         self.aid = str(acc["account_id"])
-        self.name = str(acc.get("name") or f"ZX{self.aid[-4:]}")
+        self.name = str(acc.get("name") or f"Ariyan{self.aid[-4:]}")
         self.jwt = str(acc["jwt_token"])
         self.srv_url = str(acc.get("server_url") or self.ml["client_servers"][0]).rstrip("/")
         self.online_addr = self._pick_healthy_online_addr(str(acc.get("functional_addrs") or ""))
@@ -691,7 +691,7 @@ class CraftlandBotWorker:
                 )
 
                 async def _pull_s5(u: str) -> List[str]:
-                    st, buf = await http_req(self.session, "GET", u, headers={"User-Agent": "ZX/37"}, timeout_sec=3.5, connect_sec=2.0)
+                    st, buf = await http_req(self.session, "GET", u, headers={"User-Agent": "Ariyan/37"}, timeout_sec=3.5, connect_sec=2.0)
                     if st != 200 or not buf:
                         return []
                     hits = ip_re.findall(buf.decode("utf-8", errors="ignore"))
