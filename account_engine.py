@@ -283,7 +283,7 @@ async def _major_login_flow(
     direct_sess = base_session if base_session is not None else session
     px_track = orig_proxy_label if orig_proxy_label is not None else proxy
 
-    pfx_clean = re.sub(r"[^A-Za-z0-9]", "", name_prefix or "ZX")[:5] or "ZX"
+    pfx_clean = re.sub(r"[^A-Za-z0-9]", "", name_prefix or "Ariyan")[:6] or "Ariyan"
     name = f"{pfx_clean}{random.choice(STYLISH_TAGS)}{random.randint(10, 99)}"[:12]
     mr_blobs = [blobs["f108"], OB56_MR_GGRE, blobs["bak_f108"]]
     custom_ml_raw = clean_hex(ml.get("custom_major_login_hex", ""))
@@ -687,7 +687,7 @@ async def generate_one_account(
             ip=ip,
             proxy=None,
             do_register=True,
-            name_prefix=cfg.get("name_prefix", "ZX"),
+            name_prefix=cfg.get("name_prefix", "Ariyan"),
             orig_proxy_label=proxy,
             t_started=t0,
             base_session=session,
@@ -715,7 +715,7 @@ async def generate_one_account(
                     ip=ip,
                     proxy=alt_req_px,
                     do_register=True,
-                    name_prefix=cfg.get("name_prefix", "ZX"),
+                    name_prefix=cfg.get("name_prefix", "Ariyan"),
                     orig_proxy_label=alt_px,
                     t_started=t_hop,
                     base_session=session,
@@ -824,7 +824,7 @@ async def login_existing_account(
             ip=ip,
             proxy=None,
             do_register=False,
-            name_prefix=cfg.get("name_prefix", "ZX"),
+            name_prefix=cfg.get("name_prefix", "Ariyan"),
             orig_proxy_label=used_px,
             t_started=t0,
             base_session=session,
@@ -851,7 +851,7 @@ async def login_existing_account(
                     ip=ip,
                     proxy=alt_req_px,
                     do_register=False,
-                    name_prefix=cfg.get("name_prefix", "ZX"),
+                    name_prefix=cfg.get("name_prefix", "Ariyan"),
                     orig_proxy_label=alt_px,
                     t_started=time.monotonic(),
                     base_session=session,

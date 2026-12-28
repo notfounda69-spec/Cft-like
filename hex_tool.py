@@ -25,7 +25,7 @@ def main():
     key = base64.b64decode(ml["aes_key_b64"])
     iv = base64.b64decode(ml["aes_iv_b64"])
 
-    print("\n=== ZX JIHAD · HEX INSPECTOR & INJECTOR ===")
+    print("\n=== ARIYAN · HEX INSPECTOR & INJECTOR ===")
     print("1. Decode Hex (AES + Protobuf)")
     print("2. Inject Craftland Follow Hex")
     print("3. Inject Craftland Map Like Hex")

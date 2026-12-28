@@ -129,15 +129,15 @@ def render_banner(target_n: int) -> None:
         pass
     w = _box_w()
     print()
-    print(_btop(clr("ZX PROXY HUNTER", "white"), w))
+    print(_btop(clr("ARIYAN PROXY HUNTER", "white"), w))
     if w >= 44:
-        print(_brow(f"  {clr('███████╗██╗  ██╗', 'green')}  {clr('Z X   A U T O', 'white')}", w))
-        print(_brow(f"  {clr('╚══███╔╝╚██╗██╔╝', 'green')}  {clr('───────────────────', 'gray')}", w))
-        print(_brow(f"  {clr('  ███╔╝  ╚███╔╝ ', 'green')}  {clr('TARGET :', 'gray')} {clr(f'{target_n} GARENA LIVE', 'cyan')}", w))
-        print(_brow(f"  {clr(' ███╔╝   ██╔██╗ ', 'green')}  {clr('OUTPUT :', 'gray')} {clr('proxy.txt', 'gold')}", w))
-        print(_brow(f"  {clr('███████╗██╔╝ ██╗', 'green')}  {clr('ENGINE :', 'gray')} {clr('AUTO VERIFY', 'green')}", w))
+        print(_brow(f"  {clr(' █████╗ ██████╗ ', 'green')}  {clr('A R I Y A N', 'white')}", w))
+        print(_brow(f"  {clr('██╔══██╗██╔══██╗', 'green')}  {clr('───────────────────', 'gray')}", w))
+        print(_brow(f"  {clr('███████║██████╔╝', 'green')}  {clr('TARGET :', 'gray')} {clr(f'{target_n} GARENA LIVE', 'cyan')}", w))
+        print(_brow(f"  {clr('██╔══██║██╔══██╗', 'green')}  {clr('OUTPUT :', 'gray')} {clr('proxy.txt', 'gold')}", w))
+        print(_brow(f"  {clr('██║  ██║██║  ██║', 'green')}  {clr('ENGINE :', 'gray')} {clr('AUTO VERIFY', 'green')}", w))
     else:
-        print(_brow(f"  {clr('ZX PROXY HUNTER', 'green')} {clr(f'({target_n})', 'cyan')}", w))
+        print(_brow(f"  {clr('ARIYAN PROXY HUNTER', 'green')} {clr(f'({target_n})', 'cyan')}", w))
     print(_bbot(w))
     print()
 
@@ -232,7 +232,7 @@ async def _fetch_all_sources(session: aiohttp.ClientSession, out_dir: str) -> Li
     async def _pull(proto: str, url: str) -> List[str]:
         tm = aiohttp.ClientTimeout(total=5.0, connect=2.5)
         try:
-            async with session.get(url, headers={"User-Agent": "ZX-HUNTER/21"}, timeout=tm) as r:
+            async with session.get(url, headers={"User-Agent": "ARIYAN-HUNTER/21"}, timeout=tm) as r:
                 if r.status != 200:
                     return []
                 txt = await r.text(errors="ignore")
@@ -452,7 +452,7 @@ async def hunt_socks5_tcp(target_n: int = 30, out_dir: str = BASE_DIR) -> List[s
     async with aiohttp.ClientSession(connector=conn) as session:
         async def _pull(url: str) -> List[str]:
             try:
-                async with session.get(url, headers={"User-Agent": "ZX-HUNTER/2.0"}, timeout=aiohttp.ClientTimeout(total=4.5)) as r:
+                async with session.get(url, headers={"User-Agent": "ARIYAN-HUNTER/2.0"}, timeout=aiohttp.ClientTimeout(total=4.5)) as r:
                     if r.status != 200:
                         return []
                     hits = IP_PORT_RE.findall(await r.text(errors="ignore"))
@@ -515,7 +515,7 @@ async def _main() -> None:
 
     main_py = os.path.join(BASE_DIR, "main.py")
     if found and not only_hunt and os.path.isfile(main_py):
-        log_msg(f"Auto-Starting ZX Craftland (5 Ac -> Net Off + Like Loop)...", "cyan")
+        log_msg(f"Auto-Starting Ariyan Craftland (5 Ac -> Net Off + Like Loop)...", "cyan")
         await asyncio.sleep(0.8)
         os.execv(sys.executable, [sys.executable, main_py, "--auto"])
 
@@ -524,4 +524,4 @@ if __name__ == "__main__":
     try:
         asyncio.run(_main())
     except KeyboardInterrupt:
-        print(f"\n{C['green']}● [ZX-HUNTER] Closed.{C['reset']}\n")
+        print(f"\n{C['green']}● [ARIYAN-HUNTER] Closed.{C['reset']}\n")
